@@ -4,6 +4,14 @@
 
 Rulebooks officiels des VCT (circuit e-sport de Valorant)
 
-## Modèle
+## Stack
 
-Soit gemini-flash-lite, soit un modèle local via ollama (qwen3 ?)
+| role| outil|
+|---|---|
+| Langage | Python |
+| Framework d'agent | pydantic-AI |
+| LLM | Gemini (Flash Lite) |
+| Embeddings | `gemini-embedding-001` |
+| Base vectorielle | ChromaDB |
+| Extract PDF | pypdf |
+| Interface | streamlit |
